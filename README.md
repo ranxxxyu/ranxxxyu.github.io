@@ -1,6 +1,6 @@
 # Personal Homepage
 
-Personal homepage hosted on GitHub Pages at **https://xinyuran.github.io**.
+Personal homepage hosted on GitHub Pages at **https://ranxxxyu.github.io**.
 
 ## Local Preview
 
