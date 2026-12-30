@@ -1,4 +1,4 @@
-# Xinyu Ran (冉新宇) — Personal Homepage
+# Personal Homepage
 
 Personal homepage hosted on GitHub Pages at **https://xinyuran.github.io**.
 
